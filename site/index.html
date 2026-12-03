@@ -11,6 +11,59 @@
     />
     <link rel="canonical" href="https://signalboy.suryansh.work/" />
 
+    <!--
+      The author's @id is the Person id suryansh.work uses, so Google reads
+      Signal Boy's author as the same person as the portfolio and the other apps.
+    -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://signalboy.suryansh.work/#website",
+            "url": "https://signalboy.suryansh.work/",
+            "name": "Signal Boy",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://suryansh.work/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://signalboy.suryansh.work/#app",
+            "name": "Signal Boy",
+            "url": "https://signalboy.suryansh.work/",
+            "description": "A local WiFi survey tool on a Game Boy LCD. Walk around and watch the dBm move. Run it with npx signalboy: no install, no dependencies.",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "macOS, Windows, Linux",
+            "softwareRequirements": "Node.js 20 or later",
+            "isAccessibleForFree": true,
+            "license": "https://opensource.org/licenses/MIT",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "image": "https://signalboy.suryansh.work/og.png",
+            "author": { "@id": "https://suryansh.work/#person" },
+            "sameAs": [
+              "https://github.com/Suryansh-Codes2209/Signal-Boy",
+              "https://www.npmjs.com/package/signalboy"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://suryansh.work/#person",
+            "name": "Suryansh Chaudhary",
+            "url": "https://suryansh.work/",
+            "sameAs": [
+              "https://github.com/Suryansh-Codes2209",
+              "https://www.linkedin.com/in/suryansh-chaudhary-2209/",
+              "https://x.com/suryanshbuilds",
+              "https://dev.to/dev_suryansh",
+              "https://www.reddit.com/user/Zestyclose-Drag-2153/",
+              "https://www.producthunt.com/@suryansh_chaudhary"
+            ]
+          }
+        ]
+      }
+    </script>
+
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://signalboy.suryansh.work/" />
     <meta property="og:site_name" content="Signal Boy" />
